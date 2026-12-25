@@ -1,0 +1,5 @@
+meta.system.definition:
+  id: taskcraft
+  name: TaskCraft TRPG ベーシックルール
+  tars_version: 1.0.0
+  description: TaskCraft TRPG ベーシックルール v1.7 の TARS 版（CC BY 4.0）

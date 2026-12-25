@@ -1,0 +1,10 @@
+# 改行を LF に固定する（core.autocrlf の設定にかかわらず、取り出しても LF のまま）
+* text=auto eol=lf
+
+# 画像と PDF は変換しない
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.pdf binary
+*.zip binary
