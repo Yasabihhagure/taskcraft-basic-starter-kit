@@ -73,8 +73,15 @@ meta.rules.delegated:
 meta.rules.individual_example:
   name: 個別ルールの例
   source_ref: ベーシックルール第10節
-  definition: 個別ルールは、ベーシックルールに世界観を載せる文書。世界の設定、種族や職業、魔法や異能、装備と通貨、戦闘や暮らしの細部を定める
-  example: 『TaskCraft TRPG 個別ルール：異世界ファンタジー』。魔法を技術として学べる中世風の世界で、冒険と仕事と暮らしを遊ぶ。異世界から来た転生者を演じることもできる
+  definition: 個別ルールは、ベーシックルールに世界観を載せる文書。世界の設定、種族や職業、魔法や異能、装備と通貨、戦闘や暮らしの細部などを、世界に合わせて定める
+  examples:
+    異世界ファンタジー: 『TaskCraft TRPG 個別ルール：異世界ファンタジー』。魔法を技術として学べる中世風の世界で、冒険と仕事と暮らしを遊ぶ。異世界から来た転生者を演じることもできる
+    ソフトウェア開発: 『TaskCraft TRPG 個別ルール：ソフトウェア開発』。現代の日本を舞台に、数人のチームでソフトウェアの開発プロジェクトを進める。仕事の割り振り、品質と納期のせめぎ合い、無理をしたときの心身への負担を体験できる
+  under_consideration:
+    note: 検討中。どれも仮の題で、内容は変わることがある
+    現代日本: 題名のみ
+    近未来SF（地球圏＋ロボット）: 題名のみ
+    世界管理者: 上位次元の役所に勤める管理官となり、担当する世界を作り、運用し、上司の査定を受ける。異世界に転生する側ではなく、転生させる「神様」の側を遊ぶ
 ```
 
 ```toon
@@ -217,7 +224,7 @@ meta.license.cc_by:
 - rule.mass.aftermath
 - rule.mass.example
 
-### rule_task.md（7ブロック）
+### rule_task.md（8ブロック）
 - rule.task.elements
 - rule.task.progress
 - rule.task.progress_result

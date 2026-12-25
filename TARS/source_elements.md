@@ -35,7 +35,7 @@ TARS変換ガイド Step1・Step4 に基づくチェックリスト。全見出�
 - [x] 8. 小行動・気分を高める小行動・小行動の作り方（v1.3） → rule_daily.md
 - [x] 8. 時間帯で進める場面（v1.5） → rule_daily.md
 - [x] 9. スキルの成長 → rule_daily.md
-- [x] 10. 個別ルールの例：異世界ファンタジー → meta_index.md
+- [x] 10. 個別ルールの例 → meta_index.md
 - [x] 11. ライセンス → meta_index.md
 - [x] 付記：この案で決めたこと／個別ルールに回したこと → meta_index.md（個別ルールで定めることは meta.rules.delegated。決めたことは各ルールのブロックに反映済みの要約）
 - [x] 付記：改版履歴 → 対象外。変換しない（版の記録。プラグインの版は meta.plugin.taskcraft_basic）
