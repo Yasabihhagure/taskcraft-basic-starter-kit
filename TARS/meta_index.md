@@ -1,6 +1,6 @@
 # メタ情報と用語
 
-TaskCraft TRPG ベーシックルール v1.7 の TARS 1.0.0 変換プラグインの索引である。AI-GMは起動時にこのファイルのメタ情報とUIDリストを読み、判定が必要なときに該当ファイルのブロックだけを参照する（エフェメラル参照）。
+TaskCraft TRPG ベーシックルール v1.8 の TARS 1.0.0 変換プラグインの索引である。AI-GMは起動時にこのファイルのメタ情報とUIDリストを読み、判定が必要なときに該当ファイルのブロックだけを参照する（エフェメラル参照）。
 
 ```toon
 meta.plugin.taskcraft_basic:
@@ -44,7 +44,7 @@ meta.term.glossary:
   skill: キャラクターの技術力。名前とレベルで表す @rule.character.skill_level
   task: 作業の単位。完了に必要な作業量、難易度、品質、成果物を持つ @rule.task.elements
   iteration: 日常生活を区切る期間。通常は1週間。個別ルールによっては1か月 @rule.daily.iteration
-  time_slot: コマ。旅の1日や行事を細かく進めるときの、2〜3時間の時間帯 @rule.daily.time_slot
+  time_slot: コマ。行動の中を細かく進めるときの区切り。長さは2〜3時間を標準とし、場面に合わせて変えてよい @rule.daily.time_slot
   physical: 体調。肉体的な状態。旧HPに相当するが、数値ではなく状態名で表す @rule.state.scale
   mental: 精神。精神的な状態。旧MPに相当するが、数値ではなく状態名で表す @rule.state.scale
   injury_tag: 傷病タグ。怪我や病気の記録。基本は重さ（軽傷／重症）で、内容はフレーバー @rule.injury.tag
